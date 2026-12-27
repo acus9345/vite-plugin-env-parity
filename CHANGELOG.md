@@ -2,6 +2,12 @@
 
 All notable changes to this project are documented here. The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/) and the project uses [Semantic Versioning](https://semver.org/).
 
+## [0.2.1] - 2026-12-27
+
+### Changed
+
+- Needs `@acus9345/env-parity` 0.1.2: `KEY= # comment` counts as empty, values that end in a backslash no longer hide the variables after them, and `scan` finds `process.env?.X` and `import.meta.env?.X`.
+
 ## [0.2.0] - 2026-10-22
 
 ### Changed
@@ -24,5 +30,6 @@ All notable changes to this project are documented here. The format follows [Kee
 - `EnvParityError` with machine-readable `code` values, and TypeScript types for all options.
 - Supports Vite 6, 7 and 8.
 
+[0.2.1]: https://github.com/acus9345/vite-plugin-env-parity/releases/tag/v0.2.1
 [0.2.0]: https://github.com/acus9345/vite-plugin-env-parity/releases/tag/v0.2.0
 [0.1.0]: https://github.com/acus9345/vite-plugin-env-parity/releases/tag/v0.1.0
